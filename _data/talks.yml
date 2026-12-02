@@ -19,6 +19,7 @@
   event: Research Group Meetings in Nuclear and Particle Physics
   location: São Paulo, Brazil
   event_url: https://www.ictp-saifr.org/nuclearparticlemeetings/
+  
 - date: "2026-11"
   speaker: Thiago Siqueira Domingues
   type: Seminar
@@ -33,6 +34,12 @@
   event: Research Group Meetings in Nuclear and Particle Physics
   location: São Paulo, Brazil
   event_url: https://www.ictp-saifr.org/nuclearparticlemeetings/
+- date: "2026-11"
+  speaker: Osvaldo Ferreira Neto
+  type: Seminar
+  title: "Pion fingerprints on QCD matter: from colliders to the cosmos"
+  event: Astro+HEP meeting - IF-UFRJ
+  location: Rio de Janeiro, Brazil
 - date: "2026-06"
   speaker: Giuliano de Souza Dias
   type: Talk
@@ -54,6 +61,12 @@
   event: EMMI Workshop on Light-Ion Collisions 2026
   location: Heidelberg, Germany
   url: https://indico.gsi.de/event/25022/contributions/101728/
+  - date: "2026-09"
+  speaker: Osvaldo Ferreira Neto
+  type: talk
+  title: "Static linear response of hot and dense QCD matter to electromagnetic fields"
+  event: Encontro de Primavera SBF 2026
+  location: Vitória, Brazil
 - date: 2026-06
   speaker: João Paulo Picchetti
   type: Talk
