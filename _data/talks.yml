@@ -20,6 +20,23 @@
   location: São Paulo, Brazil
   event_url: https://indico.global/event/15832/overview
   url: https://indico.global/event/15832/contributions/166452/
+- date: "2026-12"
+  speaker: Thiago Siqueira Domingues
+  coauthors: [N. A. Moraes, M. Luzum]
+  type: Talk
+  title: "The Effect of Correlated Experimental Uncertainties on Bayesian Inference of Quark-Gluon Plasma Properties"
+  event: 15th Latin American Symposium on Nuclear Physics and Applications (LASNPA)
+  location: São Paulo, Brazil
+  event_url: https://indico.global/event/15832/overview
+  url: https://indico.global/event/15832/contributions/168385/
+- date: "2026-12"
+  speaker: Luiza Fernanda Perin
+  type: Poster
+  title: "Inference of the Quantum Chromodynamics Equation of State"
+  event: 15th Latin American Symposium on Nuclear Physics and Applications (LASNPA)
+  location: São Paulo, Brazil
+  event_url: https://indico.global/event/15832/overview
+  url: https://indico.global/event/15832/contributions/166444/
 - date: "2026-11"
   speaker: Osvaldo Ferreira Neto
   type: Seminar
