@@ -74,6 +74,10 @@ Add a new entry at the top of [`_data/talks.yml`](_data/talks.yml):
 
 ## Updating Publications
 
+A GitHub Actions workflow (`.github/workflows/inspire-sync.yml`) runs automatically on the 2nd of each month (and can be triggered manually from the **Actions** tab) to open a pull request whenever new papers or DOIs appear on INSPIRE-HEP. To enable PR creation, make sure **Settings → Actions → General → Workflow permissions → Allow GitHub Actions to create and approve pull requests** is checked.
+
+To run the script locally:
+
 ```bash
 pip install requests pyyaml
 

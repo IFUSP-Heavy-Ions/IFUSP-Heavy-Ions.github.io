@@ -1,0 +1,95 @@
+# Once a month, refresh _data/publications.yml from INSPIRE-HEP and propose the
+# changes as a pull request for a maintainer to review (never merged automatically).
+#
+#   - default mode searches INSPIRE-HEP for active members with `inspire_bai`
+#     in _data/members.yml (from 2019 onward);
+#   - --update-missing-dois fills in DOIs for entries that already have an arXiv ID.
+#
+# A single pull request from the branch automation/inspire-sync is kept up to
+# date: if one is already open, it is updated instead of opening another.
+#
+# One-time setup in the repository: Settings → Actions → General → Workflow
+# permissions → tick "Allow GitHub Actions to create and approve pull requests".
+# It can also be run by hand from the Actions tab ("Run workflow").
+name: INSPIRE sync
+
+on:
+  schedule:
+    - cron: "23 5 2 * *"   # 05:23 UTC on the 2nd of every month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: inspire-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.event_name == 'workflow_dispatch' || github.repository_owner == 'IFUSP-Heavy-Ions'
+    runs-on: ubuntu-latest
+    env:
+      BRANCH: automation/inspire-sync
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests pyyaml
+
+      - name: Fetch new publications and fill missing DOIs
+        run: |
+          set -o pipefail
+          python scripts/update_publications_from_inspirehep.py --since-year 2019 2>&1 | tee sync.log
+          python scripts/update_publications_from_inspirehep.py --update-missing-dois 2>&1 | tee -a sync.log
+
+      - name: Validate publications YAML
+        run: |
+          python - <<'PYEOF'
+          import yaml
+          data = yaml.safe_load(open("_data/publications.yml"))
+          assert isinstance(data, list) and len(data) > 0
+          print(f"✓ _data/publications.yml valid ({sum(len(g.get('items', [])) for g in data)} entries)")
+          PYEOF
+
+      - name: Open or update the pull request
+        run: |
+          if git diff --quiet -- _data/publications.yml; then
+            echo "Publications are already in sync with INSPIRE-HEP; nothing to propose."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.io"
+          git switch -C "$BRANCH"
+          git add _data/publications.yml
+          git commit -m "Sync publications with INSPIRE-HEP ($(date -u +%Y-%m-%d))"
+          git push --force origin "$BRANCH"
+
+          {
+            echo "Automatic monthly sync of \`_data/publications.yml\` with INSPIRE-HEP."
+            echo
+            echo "**Please review the diff before merging**: check that new papers belong on the site and that author lists and venues look right."
+            echo
+            echo "<details><summary>Sync log</summary>"
+            echo
+            echo '```'
+            cat sync.log
+            echo '```'
+            echo "</details>"
+          } > pr-body.md
+
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$BRANCH" --body-file pr-body.md
+            echo "Updated the open pull request."
+          else
+            gh pr create --base "${{ github.event.repository.default_branch }}" --head "$BRANCH" \
+              --title "Monthly INSPIRE-HEP sync of publications" --body-file pr-body.md
+          fi
