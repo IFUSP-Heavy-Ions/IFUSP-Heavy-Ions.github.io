@@ -12,6 +12,14 @@
 #   event_url: (optional) Link to the event page
 #   video:     (optional) Link to recording
 
+- date: "2026-12"
+  speaker: Matthew Luzum
+  type: Talk
+  title: "Nuclear structure from ultrarelativistic collisions"
+  event: 15th Latin American Symposium on Nuclear Physics and Applications (LASNPA)
+  location: São Paulo, Brazil
+  event_url: https://indico.global/event/15832/overview
+  url: https://indico.global/event/15832/contributions/166452/
 - date: "2026-11"
   speaker: Osvaldo Ferreira Neto
   type: Seminar
