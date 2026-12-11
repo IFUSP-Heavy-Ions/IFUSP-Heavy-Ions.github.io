@@ -28,6 +28,7 @@
     </h3>
     <p class="talk-meta">
       <span class="badge" data-badge="{{ t.type | slugify }}">{{ t.type }}</span>
+      {%- if t.award %}<span class="badge badge-award">{% include icon.html name="award" %}{{ t.award }}</span>{% endif %}
       {% if member_names contains t.speaker -%}
         <a class="talk-speaker" href="{{ '/members/' | relative_url }}#{{ t.speaker | slugify: 'latin' }}">{{ t.speaker }}</a>
       {%- else -%}

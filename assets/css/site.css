@@ -646,6 +646,15 @@ main:focus { outline: none; }
   white-space: nowrap;
 }
 
+.badge-award {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32em;
+  color: #fde68a;
+  background: rgba(245, 158, 11, 0.16);
+  border: 1px solid rgba(251, 191, 36, 0.38);
+}
+
 /* ---------- Talks ---------- */
 .talk-list { list-style: none; margin: 0; padding: 0; }
 

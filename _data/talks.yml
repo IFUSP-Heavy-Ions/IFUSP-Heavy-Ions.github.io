@@ -5,6 +5,7 @@
 #   date:      "YYYY-MM" (quoted)
 #   speaker:   Full name matching _data/members.yml
 #   type:      Plenary talk | Invited talk | Talk | Flash talk | Seminar | Colloquium | Poster
+#   award:     (optional) Award or distinction (e.g. "Best Poster Award")
 #   title:     Presentation title (in double quotes)
 #   event:     Conference, workshop, or seminar series name
 #   location:  "City, Country" or "Online"
@@ -32,6 +33,7 @@
 - date: "2026-12"
   speaker: Luiza Fernanda Perin
   type: Poster
+  award: Best Poster Award
   title: "Inference of the Quantum Chromodynamics Equation of State"
   event: 15th Latin American Symposium on Nuclear Physics and Applications (LASNPA)
   location: São Paulo, Brazil
