@@ -1,5 +1,14 @@
 - category: Group Publications
   items:
+  - year: 2026
+    title: Probing radial flow via the differential flow coefficient v₀(pT) using CMS open data
+    authors: A. E. F. G. Ferreira, T. S. Domingues, M. Luzum, C. A. Bernardes
+    venue: arXiv:2611.30904 [nucl-ex]
+  - year: 2024
+    title: Introdução à inferência Bayesiana: técnicas estatísticas para análise de dados de íons pesados relativísticos
+    authors: L. Santos, T. S. Domingues
+    venue: arXiv:2406.18734 [hep-ph]
+    doi: 10.5281/zenodo.11430830
   - year: 2025
     title: Universality of scaled particle spectra in ultrarelativistic heavy-ion
       collisions
