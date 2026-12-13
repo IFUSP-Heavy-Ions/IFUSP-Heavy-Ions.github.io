@@ -1,74 +1,11 @@
 - category: Group Publications
   items:
   - year: 2026
-    title: Probing radial flow via the differential flow coefficient v₀(pT) using CMS open data
+    title: Probing radial flow via the differential flow coefficient v₀(pT) using
+      CMS open data
     authors: A. E. F. G. Ferreira, T. S. Domingues, M. Luzum, C. A. Bernardes
     venue: Under review (Submitted to PRC)
     arxiv: '2611.30904'
-  - year: 2025
-    title: Universality of scaled particle spectra in ultrarelativistic heavy-ion
-      collisions
-    authors: C. D. Muncinelli et al. (The ExTrEMe Collaboration)
-    venue: Phys.Rev.C 112 (2025) 6
-    doi: 10.1103/2yqq-qfwd
-    arxiv: '2406.15208'
-  - year: 2025
-    title: Probing the onset of collectivity via scaled particle spectra in ultrarelativistic
-      nuclear collisions
-    authors: T. S. Domingues et al. (The ExTrEMe Collaboration)
-    venue: Quark Matter 2025 proceedings
-    doi: 10.1051/epjconf/202636404011
-    arxiv: '2508.21176'
-  - year: 2026
-    title: The shape of transverse momentum spectra in hybrid hydrodynamic models
-    authors: T. S. Domingues et al. (The ExTrEMe Collaboration)
-    venue: Under review
-    arxiv: '2602.22490'
-  - year: 2026
-    title: Scaled transverse-momentum spectra as a probe of collective dynamics in
-      heavy-ion collisions
-    authors: T. S. Domingues and Matthew Luzum for the ExTrEMe Collaboration
-    venue: Advances in QCD at the LHC and the EIC 2025 proceedings
-    arxiv: '2603.15891'
-  - year: 2024
-    title: Causality violations in simulations of large and small heavy-ion collisions
-    authors: R. Krupczak et al. (The ExTrEMe Collaboration)
-    venue: Phys. Rev. C 109, 034908
-    doi: 10.1103/PhysRevC.109.034908
-    arxiv: '2311.02210'
-  - year: 2023
-    title: Pre-hydrodynamic evolution in large and small systems
-    authors: T. N. da Silva et al. (The ExTrEMe Collaboration)
-    venue: Phys. Rev. C 107, 044901
-    doi: 10.1103/PhysRevC.107.044901
-    arxiv: '2211.10561'
-  - year: 2023
-    title: Assessing the ultracentral flow puzzle in hydrodynamic modeling of heavy-ion
-      collisions
-    authors: A. V. Giannini et al. (The ExTrEMe Collaboration)
-    venue: Phys. Rev. C 107, 044907
-    doi: 10.1103/PhysRevC.107.044907
-    arxiv: '2203.17011'
-  - year: 2021
-    title: Pre-hydrodynamic evolution and its signatures in final-state heavy-ion
-      observables
-    authors: T. N. da Silva et al.
-    venue: Phys. Rev. C 103, 054906
-    doi: 10.1103/PhysRevC.103.054906
-    arxiv: '2006.02324'
-  - year: 2020
-    title: Probing the structure of the initial state of heavy-ion collisions with
-      pT-dependent flow fluctuations
-    authors: M. Hippert et al. (The ExTrEMe Collaboration)
-    venue: Phys. Rev. C 102, 064909
-    doi: 10.1103/PhysRevC.102.064909
-    arxiv: '2006.13358'
-  - year: 2020
-    title: Measuring Momentum-Dependent Flow Fluctuations in Heavy-Ion Collisions
-    authors: M. Hippert et al.
-    venue: Phys. Rev. C 101, 034903
-    doi: 10.1103/PhysRevC.101.034903
-    arxiv: '1906.08915'
   - year: 2026
     title: Are hybrid hydrodynamic models missing soft-pion physics?
     authors: Ferreira, Osvaldo et al.
@@ -99,6 +36,17 @@
     doi: 10.1103/pcbf-pg4p
     arxiv: '2603.26946'
   - year: 2026
+    title: Scaled transverse-momentum spectra as a probe of collective dynamics in
+      heavy-ion collisions
+    authors: T. S. Domingues and Matthew Luzum for the ExTrEMe Collaboration
+    venue: Advances in QCD at the LHC and the EIC 2025 proceedings
+    arxiv: '2603.15891'
+  - year: 2026
+    title: The shape of transverse momentum spectra in hybrid hydrodynamic models
+    authors: T. S. Domingues et al. (The ExTrEMe Collaboration)
+    venue: Under review
+    arxiv: '2602.22490'
+  - year: 2026
     title: Longitudinal dynamics of large and small systems from a 3D Bayesian calibration
       of RHIC top-energy collision data
     authors: Mankolli, A. et al.
@@ -117,6 +65,27 @@
     venue: J.Phys.G, 095105
     doi: 10.1088/1361-6471/aea878
     arxiv: '2508.05292'
+  - year: 2026
+    title: Initial-state charge density predicts final-state net charge flow in heavy-ion
+      collisions
+    authors: Sousa, Jefferson et al.
+    venue: Phys.Lett.B, 140806
+    doi: 10.1016/j.physletb.2026.140806
+    arxiv: '2505.16038'
+  - year: 2026
+    title: Effect of recoils on soft-drop-groomed observables in γ-tagged jets in
+      a multistage approach
+    authors: Tachibana, Y. et al.
+    venue: Phys.Rev.C, 034910
+    doi: 10.1103/7qxy-fz41
+    arxiv: '2503.23693'
+  - year: 2025
+    title: Probing the onset of collectivity via scaled particle spectra in ultrarelativistic
+      nuclear collisions
+    authors: T. S. Domingues et al. (The ExTrEMe Collaboration)
+    venue: Quark Matter 2025 proceedings
+    doi: 10.1051/epjconf/202636404011
+    arxiv: '2508.21176'
   - year: 2025
     title: Chiral symmetry breaking and pion condensation in the early Universe
     authors: Ferreira, Osvaldo et al.
@@ -140,20 +109,6 @@
     venue: EPJ Web Conf., 02017
     doi: 10.1051/epjconf/202533902017
     arxiv: '2506.16344'
-  - year: 2026
-    title: Initial-state charge density predicts final-state net charge flow in heavy-ion
-      collisions
-    authors: Sousa, Jefferson et al.
-    venue: Phys.Lett.B, 140806
-    doi: 10.1016/j.physletb.2026.140806
-    arxiv: '2505.16038'
-  - year: 2025
-    title: 'Future Circular Collider Feasibility Study Report: Volume 1, Physics,
-      Experiments, Detectors'
-    authors: Benedikt, M. et al.
-    venue: Eur.Phys.J.C, 1468
-    doi: 10.1140/epjc/s10052-025-15077-x
-    arxiv: '2505.00272'
   - year: 2025
     title: 'Future Circular Collider Feasibility Study Report: Volume 2, Accelerators,
       Technical Infrastructure and Safety'
@@ -167,13 +122,13 @@
     venue: Eur.Phys.J.ST, 5113
     doi: 10.1140/epjs/s11734-025-01958-5
     arxiv: '2505.00273'
-  - year: 2026
-    title: Effect of recoils on soft-drop-groomed observables in γ-tagged jets in
-      a multistage approach
-    authors: Tachibana, Y. et al.
-    venue: Phys.Rev.C, 034910
-    doi: 10.1103/7qxy-fz41
-    arxiv: '2503.23693'
+  - year: 2025
+    title: 'Future Circular Collider Feasibility Study Report: Volume 1, Physics,
+      Experiments, Detectors'
+    authors: Benedikt, M. et al.
+    venue: Eur.Phys.J.C, 1468
+    doi: 10.1140/epjc/s10052-025-15077-x
+    arxiv: '2505.00272'
   - year: 2025
     title: Hybrid Hadronization -- A Study of In-Medium Hadronization of Jets
     authors: Sengupta, A. et al.
@@ -184,12 +139,6 @@
     venue: Phys.Rev.C, 064911
     doi: 10.1103/yyr5-zp16
     arxiv: '2412.19738'
-  - year: 2024
-    title: Effect of causality constraints on Bayesian analyses of heavy-ion collisions
-    authors: Domingues, Thiago S. et al.
-    venue: Phys.Rev.C, 064904
-    doi: 10.1103/PhysRevC.110.064904
-    arxiv: '2409.17127'
   - year: 2025
     title: Bayesian inference analysis of jet quenching using inclusive jet and hadron
       suppression measurements
@@ -203,6 +152,19 @@
     venue: Phys.Rev.C, 014905
     doi: 10.1103/r8jt-1xpk
     arxiv: '2407.17443'
+  - year: 2025
+    title: Universality of scaled particle spectra in ultrarelativistic heavy-ion
+      collisions
+    authors: C. D. Muncinelli et al. (The ExTrEMe Collaboration)
+    venue: Phys.Rev.C 112 (2025) 6
+    doi: 10.1103/2yqq-qfwd
+    arxiv: '2406.15208'
+  - year: 2024
+    title: Effect of causality constraints on Bayesian analyses of heavy-ion collisions
+    authors: Domingues, Thiago S. et al.
+    venue: Phys.Rev.C, 064904
+    doi: 10.1103/PhysRevC.110.064904
+    arxiv: '2409.17127'
   - year: 2024
     title: 'Introdução à inferência Bayesiana: técnicas estatísticas para análise
       de dados de íons pesados relativísticos'
@@ -251,6 +213,12 @@
     doi: 10.1051/epjconf/202429610011
     arxiv: '2312.10129'
   - year: 2024
+    title: Causality violations in simulations of large and small heavy-ion collisions
+    authors: R. Krupczak et al. (The ExTrEMe Collaboration)
+    venue: Phys. Rev. C 109, 034908
+    doi: 10.1103/PhysRevC.109.034908
+    arxiv: '2311.02210'
+  - year: 2024
     title: Hybrid Hadronization of Jet Showers from $e^++𝑒^−$ to $𝐴 + 𝐴$ with JETSCAPE
     authors: Angerami, Aaron et al.
     venue: PoS, 166
@@ -271,12 +239,6 @@
     doi: 10.22323/1.438.0128
     arxiv: '2308.02650'
   - year: 2024
-    title: Multiscale evolution of heavy flavor in the QGP
-    authors: Jetscape et al.
-    venue: PoS, 100
-    doi: 10.22323/1.438.0100
-    arxiv: '2307.09640'
-  - year: 2024
     title: New metric improving Bayesian calibration of a multistage approach studying
       hadron and inclusive jet suppression
     authors: Fan, W. et al.
@@ -284,21 +246,17 @@
     doi: 10.1103/PhysRevC.109.064903
     arxiv: '2307.09641'
   - year: 2024
+    title: Multiscale evolution of heavy flavor in the QGP
+    authors: Jetscape et al.
+    venue: PoS, 100
+    doi: 10.22323/1.438.0100
+    arxiv: '2307.09640'
+  - year: 2024
     title: Effects of multi-scale jet-medium interactions on jet substructures
     authors: Jetscape et al.
     venue: PoS, 165
     doi: 10.22323/1.438.0165
     arxiv: '2307.08125'
-  - year: 2023
-    title: Non-Gaussian transverse momentum fluctuations from impact parameter fluctuations
-    authors: Samanta, Rupam et al.
-    venue: Phys.Rev.C, 024908
-    doi: 10.1103/PhysRevC.108.024908
-    arxiv: '2306.09294'
-  - year: 2023
-    title: Hot QCD White Paper
-    authors: Arslandok, M. et al.
-    arxiv: '2303.17254'
   - year: 2024
     title: Theoretical and experimental constraints for the equation of state of dense
       and hot matter
@@ -312,28 +270,12 @@
     venue: Phys.Rev.C, L051902
     doi: 10.1103/PhysRevC.109.L051902
     arxiv: '2303.15323'
-  - year: 2023
-    title: Methods for systematic study of nuclear structure in high-energy collisions
-    authors: Luzum, Matthew, Hippert, Mauricio, Ollitrault, Jean-Yves
-    venue: Eur.Phys.J.A, 110
-    doi: 10.1140/epja/s10050-023-01021-8
-    arxiv: '2302.14026'
   - year: 2024
     title: Hard jet substructure in a multistage approach
     authors: Tachibana, Y. et al.
     venue: Phys.Rev.C, 044907
     doi: 10.1103/PhysRevC.110.044907
     arxiv: '2301.02485'
-  - year: 2023
-    title: Comprehensive Study of Multi-scale Jet–Medium Interaction
-    authors: Tachibana, Yasuki et al.
-    venue: Acta Phys.Polon.Supp., A50
-    doi: 10.5506/APhysPolBSupp.16.1-A50
-    arxiv: '2212.12188'
-  - year: 2022
-    title: Studying the impact of the nucleon size in relativistic heavy-ion collisions
-    authors: Picchetti, João Paulo
-    arxiv: '2210.03186'
   - year: 2024
     title: Imaging the initial condition of heavy-ion collisions and nuclear structure
       across the nuclide chart
@@ -341,6 +283,34 @@
     venue: Nucl.Sci.Tech., 220
     doi: 10.1007/s41365-024-01589-w
     arxiv: '2209.11042'
+  - year: 2023
+    title: Non-Gaussian transverse momentum fluctuations from impact parameter fluctuations
+    authors: Samanta, Rupam et al.
+    venue: Phys.Rev.C, 024908
+    doi: 10.1103/PhysRevC.108.024908
+    arxiv: '2306.09294'
+  - year: 2023
+    title: Hot QCD White Paper
+    authors: Arslandok, M. et al.
+    arxiv: '2303.17254'
+  - year: 2023
+    title: Methods for systematic study of nuclear structure in high-energy collisions
+    authors: Luzum, Matthew, Hippert, Mauricio, Ollitrault, Jean-Yves
+    venue: Eur.Phys.J.A, 110
+    doi: 10.1140/epja/s10050-023-01021-8
+    arxiv: '2302.14026'
+  - year: 2023
+    title: Comprehensive Study of Multi-scale Jet–Medium Interaction
+    authors: Tachibana, Yasuki et al.
+    venue: Acta Phys.Polon.Supp., A50
+    doi: 10.5506/APhysPolBSupp.16.1-A50
+    arxiv: '2212.12188'
+  - year: 2023
+    title: Pre-hydrodynamic evolution in large and small systems
+    authors: T. N. da Silva et al. (The ExTrEMe Collaboration)
+    venue: Phys. Rev. C 107, 044901
+    doi: 10.1103/PhysRevC.107.044901
+    arxiv: '2211.10561'
   - year: 2023
     title: Strange magnetars admixed with fermionic dark matter
     authors: Ferreira, Osvaldo, Fraga, Eduardo S.
@@ -359,6 +329,17 @@
     venue: Phys.Rev.C, 034911
     doi: 10.1103/PhysRevC.107.034911
     arxiv: '2204.01163'
+  - year: 2023
+    title: Assessing the ultracentral flow puzzle in hydrodynamic modeling of heavy-ion
+      collisions
+    authors: A. V. Giannini et al. (The ExTrEMe Collaboration)
+    venue: Phys. Rev. C 107, 044907
+    doi: 10.1103/PhysRevC.107.044907
+    arxiv: '2203.17011'
+  - year: 2022
+    title: Studying the impact of the nucleon size in relativistic heavy-ion collisions
+    authors: Picchetti, João Paulo
+    arxiv: '2210.03186'
   - year: 2022
     title: Role of bulk viscosity in deuteron production in ultrarelativistic nuclear
       collisions
@@ -402,13 +383,13 @@
     venue: PoS, 150
     doi: 10.22323/1.387.0150
     arxiv: '2009.02410'
-  - year: 2020
-    title: Possible octupole deformation of $^{208}$Pb and the ultracentral $v_2$
-      to $v_3$ puzzle
-    authors: Carzon, Patrick et al.
-    venue: Phys.Rev.C, 054905
-    doi: 10.1103/PhysRevC.102.054905
-    arxiv: '2007.00780'
+  - year: 2021
+    title: Pre-hydrodynamic evolution and its signatures in final-state heavy-ion
+      observables
+    authors: T. N. da Silva et al.
+    venue: Phys. Rev. C 103, 054906
+    doi: 10.1103/PhysRevC.103.054906
+    arxiv: '2006.02324'
   - year: 2021
     title: Momentum-dependent flow fluctuations as a hydrodynamic response to initial
       geometry
@@ -430,17 +411,17 @@
     doi: 10.1016/j.nuclphysa.2020.121920
     arxiv: '2002.12250'
   - year: 2021
-    title: Effects of initial state fluctuations on the mean transverse momentum
-    authors: Gardim, Fernando G. et al.
-    venue: Nucl.Phys.A, 121999
-    doi: 10.1016/j.nuclphysa.2020.121999
-    arxiv: '2002.07008'
-  - year: 2021
     title: Jet quenching in a multi-stage Monte Carlo approach
     authors: Kumar, Amit et al.
     venue: Nucl.Phys.A, 122009
     doi: 10.1016/j.nuclphysa.2020.122009
     arxiv: '2002.07124'
+  - year: 2021
+    title: Effects of initial state fluctuations on the mean transverse momentum
+    authors: Gardim, Fernando G. et al.
+    venue: Nucl.Phys.A, 121999
+    doi: 10.1016/j.nuclphysa.2020.121999
+    arxiv: '2002.07008'
   - year: 2021
     title: Multi-stage evolution of heavy quarks in the quark-gluon plasma
     authors: Vujanovic, Gojko et al.
@@ -459,6 +440,20 @@
     venue: Nucl.Phys.A, 121892
     doi: 10.1016/j.nuclphysa.2020.121892
     arxiv: '2002.01747'
+  - year: 2020
+    title: Possible octupole deformation of $^{208}$Pb and the ultracentral $v_2$
+      to $v_3$ puzzle
+    authors: Carzon, Patrick et al.
+    venue: Phys.Rev.C, 054905
+    doi: 10.1103/PhysRevC.102.054905
+    arxiv: '2007.00780'
+  - year: 2020
+    title: Probing the structure of the initial state of heavy-ion collisions with
+      pT-dependent flow fluctuations
+    authors: M. Hippert et al. (The ExTrEMe Collaboration)
+    venue: Phys. Rev. C 102, 064909
+    doi: 10.1103/PhysRevC.102.064909
+    arxiv: '2006.13358'
   - year: 2020
     title: Evolution of fluctuations in the initial state of heavy-ion collisions
       from RHIC to LHC
@@ -479,6 +474,12 @@
     venue: Nature Phys., 615
     doi: 10.1038/s41567-020-0846-4
     arxiv: '1908.09728'
+  - year: 2020
+    title: Measuring Momentum-Dependent Flow Fluctuations in Heavy-Ion Collisions
+    authors: M. Hippert et al.
+    venue: Phys. Rev. C 101, 034903
+    doi: 10.1103/PhysRevC.101.034903
+    arxiv: '1906.08915'
   - year: 2019
     title: $p_T$-dependent particle number fluctuations from principal-component analyses
       in hydrodynamic simulations of heavy-ion collisions
