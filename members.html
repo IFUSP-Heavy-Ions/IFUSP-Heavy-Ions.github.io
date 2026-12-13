@@ -62,7 +62,7 @@ wide: true
       <li{% unless seen_ids contains pid %} id="{{ pid }}"{% endunless %}>
         {%- unless seen_ids contains pid %}{%- assign seen_ids = seen_ids | push: pid %}{%- endunless %}
         <span class="alumni-name">{% if person.url %}<a href="{{ person.url }}" target="_blank" rel="noopener">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</span>
-        <span class="alumni-position">{{ group.role }}</span>
+        <span class="alumni-position">{{ group.alumni_label | default: group.role }}</span>
         <span class="alumni-affiliation">{{ person.note | default: "USP" }}</span>
         {% include member-links.html person=person %}
       </li>

@@ -27,6 +27,7 @@
 
 - role: Postdocs
   id: postdocs
+  alumni_label: Former Postdoc
   members:
     - name: Osvaldo Ferreira Neto
       active: true
@@ -63,10 +64,11 @@
 
 - role: PhD Students
   id: phd
+  alumni_label: PhD
   members:
     - name: Gabriel Alves de Lima Guimarães
       active: true
-      title: PhD Student
+      title: PhD Student (prev. MSc, IFUSP)
       institution: Institute of Physics, University of São Paulo (IFUSP)
       lattes: ""
       inspire_bai: G.M.Guimaraes.1
@@ -79,7 +81,7 @@
       lattes: ""
     - name: Thiago Siqueira Domingues
       active: true
-      title: PhD Student
+      title: PhD Student (prev. MSc, IFUSP)
       institution: Institute of Physics, University of São Paulo (IFUSP)
       orcid: 0000-0001-6756-8600
       lattes: "4092459866318436"
@@ -105,21 +107,17 @@
     - name: Jefferson Arthur Dias de Sousa
       active: false
       inspire_bai: J.B.Sousa.1
-      note: PhD, USP
+      note: PhD & MSc, USP
 
 - role: Master's Students
   id: masters
+  alumni_label: MSc
   members:
     - name: Nara Ávila Moraes
       active: true
       title: Master's Student
       institution: Institute of Physics, University of São Paulo (IFUSP)
       lattes: ""
-    - name: Gabriel Alves de Lima Guimarães
-      active: false
-      inspire_bai: G.M.Guimaraes.1
-      lattes: ""
-      note: MSc, USP (later PhD student in group)
     - name: Luiza Fernanda Perin
       active: true
       title: Master's Student
@@ -135,25 +133,12 @@
     - name: Rodrigo Guanciale Franco
       active: false
       orcid: 0000-0002-5557-9836
-      note: MSc, USP
-    - name: Jefferson Arthur Dias de Sousa
-      active: false
-      inspire_bai: J.B.Sousa.1
-      note: MSc, USP (later PhD student in group)
-    - name: Thiago Siqueira Domingues
-      active: false
-      orcid: 0000-0001-6756-8600
-      lattes: "4092459866318436"
-      inspire_bai: T.S.Domingues.1
-      note: MSc, USP (later PhD student in group)
+      note: MSc & IC, USP
 
 - role: Undergraduate Researchers
   id: undergrads
+  alumni_label: Undergrad (IC)
   members:
-    - name: Rodrigo Guanciale Franco
-      active: false
-      orcid: 0000-0002-5557-9836
-      note: Later Master's student in group
     - name: Giulia Ghio
       active: false
       lattes: ""
